@@ -5,6 +5,7 @@ def generate_sass_idea():
     """
     Generates a random SASS idea.
     """
+    # Lists of components for generating ideas
     problem_area = [
         "project management",
         "social media",
