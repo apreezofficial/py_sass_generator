@@ -17,6 +17,8 @@ def generate_sass_idea():
         "travel",
         "music",
         "real estate",
+        "food and beverage",
+        "gaming",
     ]
 
     target_audience = [
