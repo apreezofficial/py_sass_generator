@@ -32,6 +32,8 @@ def generate_sass_idea():
         "families",
         "musicians",
         "real estate agents",
+        "non-profits",
+        "startups",
     ]
 
     monetization_model = [
