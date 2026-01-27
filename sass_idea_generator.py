@@ -42,6 +42,8 @@ def generate_sass_idea():
         "pay-per-use",
         "one-time purchase",
         "ad-supported",
+        "commission-based",
+        "usage-based",
     ]
 
     idea = f"A {random.choice(monetization_model)} SASS for {random.choice(problem_area)} targeted at {random.choice(target_audience)}."
