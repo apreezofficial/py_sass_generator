@@ -46,7 +46,11 @@ def generate_sass_idea():
         "usage-based",
     ]
 
-    idea = f"A {random.choice(monetization_model)} SASS for {random.choice(problem_area)} targeted at {random.choice(target_audience)}."
+    idea = (
+        f"A {random.choice(monetization_model)} SASS for "
+        f"{random.choice(problem_area)} targeted at "
+        f"{random.choice(target_audience)}."
+    )
     return idea
 
 if __name__ == "__main__":
