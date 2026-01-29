@@ -46,6 +46,14 @@ def generate_sass_idea():
         "usage-based",
     ]
 
+    feature = [
+        "with a built-in CRM",
+        "with a mobile app",
+        "with a strong focus on analytics",
+        "with a collaborative feature",
+        "with a public API",
+    ]
+
     idea = (
         f"A {random.choice(monetization_model)} SASS for "
         f"{random.choice(problem_area)} targeted at "
