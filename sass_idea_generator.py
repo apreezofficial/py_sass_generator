@@ -57,7 +57,8 @@ def generate_sass_idea():
     idea = (
         f"A {random.choice(monetization_model)} SASS for "
         f"{random.choice(problem_area)} targeted at "
-        f"{random.choice(target_audience)}."
+        f"{random.choice(target_audience)} "
+        f"{random.choice(feature)}."
     )
     return idea
 
