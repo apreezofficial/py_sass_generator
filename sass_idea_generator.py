@@ -52,6 +52,8 @@ def generate_sass_idea():
         "with a strong focus on analytics",
         "with a collaborative feature",
         "with a public API",
+        "with a freemium plan",
+        "with a focus on ease of use",
     ]
 
     idea = (
