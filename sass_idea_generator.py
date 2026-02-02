@@ -65,5 +65,5 @@ def generate_sass_idea():
     return idea
 
 if __name__ == "__main__":
-    print("🚀 Your next SASS idea: 🚀")
+    print("🚀 Behold, your brilliant SASS idea: 🚀")
     print(generate_sass_idea())
