@@ -67,3 +67,4 @@ def generate_sass_idea():
 if __name__ == "__main__":
     print("🚀 Behold, your brilliant SASS idea: 🚀")
     print(generate_sass_idea())
+    print("Now go build it! 🚀")
